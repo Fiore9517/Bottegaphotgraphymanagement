@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-serif: "Cormorant Garamond", "Playfair Display", Georgia, serif;
+    --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-display: "Playfair Display", Georgia, serif;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: #2b2623;
+    background-color: #faf8f5;
+  }
+
+  h1, h2, h3, .font-serif {
+    font-family: var(--font-serif);
+  }
+
+  .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+/* Custom font previews for cover personalizations */
+.font-mirrabella { font-family: 'Playfair Display', cursive, serif; font-style: italic; }
+.font-lato { font-family: 'Lato', sans-serif; }
+.font-baskerville { font-family: 'Baskervville', serif; }
+.font-bohemefloral { font-family: 'Cormorant Garamond', cursive, serif; font-style: italic; }
+.font-showcase { font-family: 'Playfair Display', serif; letter-spacing: 0.1em; text-transform: uppercase; }
+.font-endless { font-family: 'Baskervville', cursive, serif; font-style: italic; }
+
+/* Custom smooth styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #f1ede8;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8cec4;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #c49a6c;
+}

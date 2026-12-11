@@ -1,0 +1,3438 @@
+{
+  "users": [
+    {
+      "id": "user-admin",
+      "email": "admin@bottegaliber.it",
+      "name": "Amministrazione Bottega Liber",
+      "role": "admin",
+      "phone": "+39 045 1234567",
+      "priceList": "standard_public",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "user-photo-1",
+      "email": "info@studioluceombre.it",
+      "name": "Matteo Marini (Studio Luce & Ombre)",
+      "role": "photographer",
+      "phone": "+39 06 87654321",
+      "photographerProfileId": "photo-1",
+      "priceList": "photographer_b2b",
+      "createdAt": "2026-02-15T09:30:00Z",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "user-photo-2",
+      "email": "chiara@rossifotografia.it",
+      "name": "Chiara Rossi (Rossi Fotografia)",
+      "role": "photographer",
+      "phone": "+39 02 98765432",
+      "photographerProfileId": "photo-2",
+      "priceList": "photographer_b2b",
+      "createdAt": "2026-03-10T11:00:00Z",
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "user-client-1",
+      "email": "giulia.moretti@gmail.com",
+      "name": "Giulia Moretti",
+      "role": "private_client",
+      "phone": "+39 340 1234567",
+      "affiliatedPhotographerCode": "LUCE26",
+      "affiliatedPhotographerStudio": "Studio Fotografico Luce & Ombre",
+      "priceList": "affiliated_client",
+      "createdAt": "2026-04-05T14:20:00Z",
+      "shippingAddress": {
+        "indirizzo": "Via Garibaldi 42",
+        "citta": "Firenze",
+        "cap": "50123",
+        "provincia": "FI",
+        "codiceFiscale": "MRTGLI88A41D612K"
+      },
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "user-client-2",
+      "email": "marco.bianchi@gmail.com",
+      "name": "Marco Bianchi",
+      "role": "private_client",
+      "phone": "+39 335 7766554",
+      "priceList": "standard_public",
+      "createdAt": "2026-05-12T16:45:00Z",
+      "shippingAddress": {
+        "indirizzo": "Via Nazionale 88",
+        "citta": "Milano",
+        "cap": "20124",
+        "provincia": "MI",
+        "codiceFiscale": "BNCMRA82C10F205W"
+      },
+      "approvalStatus": "approved"
+    },
+    {
+      "id": "user-production",
+      "email": "produzione@bottegaliber.it",
+      "name": "Laboratorio Produzione Bottega Liber",
+      "role": "production_operator",
+      "priceList": "standard_public",
+      "approvalStatus": "approved",
+      "createdAt": "2026-01-05T08:00:00Z"
+    }
+  ],
+  "photographers": [
+    {
+      "id": "photo-1",
+      "nomeStudio": "Studio Fotografico Luce & Ombre",
+      "titolare": "Matteo Marini",
+      "email": "info@studioluceombre.it",
+      "telefono": "+39 06 87654321",
+      "referralCode": "LUCE26",
+      "scontoPercentuale": 25,
+      "provvigionePercentuale": 15,
+      "statoApprovazione": "approved",
+      "pagamentoDifferitoAbilitato": true
+    },
+    {
+      "id": "photo-2",
+      "nomeStudio": "Rossi Fotografia Fine Art",
+      "titolare": "Chiara Rossi",
+      "email": "chiara@rossifotografia.it",
+      "telefono": "+39 02 98765432",
+      "referralCode": "ROSSI26",
+      "scontoPercentuale": 25,
+      "provvigionePercentuale": 12,
+      "statoApprovazione": "approved",
+      "pagamentoDifferitoAbilitato": false
+    },
+    {
+      "id": "photo-3",
+      "nomeStudio": "Vianello Wedding Studio",
+      "titolare": "Elena Vianello",
+      "email": "elena@vianellostudio.com",
+      "telefono": "+39 041 5544332",
+      "referralCode": "VIANELLO",
+      "scontoPercentuale": 30,
+      "provvigionePercentuale": 15,
+      "statoApprovazione": "approved",
+      "pagamentoDifferitoAbilitato": true
+    },
+    {
+      "id": "photo-4",
+      "nomeStudio": "Bellini & Co. Studio",
+      "titolare": "Marco Bellini",
+      "email": "marco@belliniphoto.it",
+      "telefono": "+39 055 4433221",
+      "referralCode": "BELLINI",
+      "scontoPercentuale": 20,
+      "provvigionePercentuale": 10,
+      "statoApprovazione": "approved",
+      "pagamentoDifferitoAbilitato": false
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-e2e-1796459092873",
+      "orderNumber": "BL-2026-000107",
+      "createdAt": "2026-12-05T08:24:52.879Z",
+      "updatedAt": "2026-12-05T08:24:52.972Z",
+      "status": "ready",
+      "priority": "urgent",
+      "layoutMode": "bottega_liber",
+      "layoutStatus": "bozza_approvata",
+      "customer": {
+        "nomeCliente": "Giulia Moretti",
+        "email": "giulia.moretti@gmail.com",
+        "telefono": "+39 347 1234567",
+        "indirizzo": "Via Roma 10",
+        "citta": "Milano",
+        "cap": "20121",
+        "provincia": "MI",
+        "codiceFiscale": "MRTGLI90A41F205X",
+        "richiestaFattura": false,
+        "nomeEvento": "Matrimonio Test E2E",
+        "dataEvento": "2026-09-20"
+      },
+      "album": {
+        "formato": "30x30",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "personalizzazioneFodera": "",
+        "modello": "Wood",
+        "materiale": "Rustic",
+        "colore": "Tortora",
+        "personalizzazioneCover": "Nessuna",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "printFiles": [
+          {
+            "id": "pf-1",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-1.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-2",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-2.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-3",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-3.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-4",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-4.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-5",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-5.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-6",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-6.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-7",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-7.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-8",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-8.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-9",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-9.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-10",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-10.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-11",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-11.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-12",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-12.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-13",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-13.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-14",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-14.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-15",
+            "uploadId": "upl-1796459092833-370d51c4fa90",
+            "name": "photo-15.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          }
+        ]
+      },
+      "miniAlbum": {
+        "enabled": false,
+        "quantity": 0,
+        "formato": "20x20",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "informazioniAggiuntive": "",
+        "abbinatoCover": true,
+        "modello": "",
+        "materiale": "",
+        "colore": "",
+        "personalizzazioneCover": "",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "pricePerUnit": 0
+      },
+      "packagings": [],
+      "photoGroups": [
+        {
+          "id": "pg-1",
+          "label": "Gruppo 1",
+          "formato": "15x21",
+          "carta": "Fineart",
+          "quantity": 2,
+          "packagingModello": "Nessuna",
+          "packagingMateriale": "",
+          "packagingColore": "",
+          "packagingQuantity": 1,
+          "indicazioni": "Bordo bianco 5mm",
+          "files": [
+            {
+              "id": "sf-1",
+              "uploadId": "upl-1796459092833-370d51c4fa90",
+              "name": "test-album-master.jpg",
+              "sizeBytes": 4133,
+              "integrityStatus": "verified"
+            }
+          ],
+          "unitPrice": 3.5,
+          "totalPrice": 7
+        }
+      ],
+      "utmSource": "direct",
+      "discountAmount": 0,
+      "subtotal": 322,
+      "taxAmount": 58.07,
+      "totalAmount": 322,
+      "paymentMethod": "stripe",
+      "paymentStatus": "paid",
+      "idempotencyKey": "test-idemp-1796459092873",
+      "termsAcceptedAt": "2026-12-05T08:24:52.874Z",
+      "pdfGenerated": true,
+      "needsManualLayout": true,
+      "noteInterne": [],
+      "appliedPriceList": "affiliated_client",
+      "prioritySurchargeAmount": 0,
+      "approvedForProduction": true,
+      "modificationRequest": {
+        "status": "resolved",
+        "message": "Correzione testo dorsino",
+        "requestedAt": "2026-12-05T08:24:52.954Z",
+        "requestedBy": "Giulia Moretti (giulia.moretti@gmail.com)",
+        "resolvedAt": "2026-12-05T08:24:52.966Z",
+        "resolvedBy": "Amministrazione Bottega Liber"
+      },
+      "uploadRegistry": [
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        },
+        {
+          "uploadId": "upl-1796459092833-370d51c4fa90",
+          "scope": "photo_group",
+          "groupId": "pg-1",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:52.852Z"
+        }
+      ],
+      "approvedForProductionAt": "2026-12-05T08:24:52.914Z",
+      "approvedForProductionBy": "Amministrazione Bottega Liber",
+      "draftApproval": {
+        "approvedAt": "2026-12-05T08:24:52.947Z",
+        "approvedByUserId": "user-client-1",
+        "approvedByName": "Giulia Moretti"
+      }
+    },
+    {
+      "id": "ord-e2e-1796459074187",
+      "orderNumber": "BL-2026-000106",
+      "createdAt": "2026-12-05T08:24:34.194Z",
+      "updatedAt": "2026-12-05T08:24:34.434Z",
+      "status": "ready",
+      "priority": "urgent",
+      "layoutMode": "bottega_liber",
+      "layoutStatus": "bozza_approvata",
+      "customer": {
+        "nomeCliente": "Giulia Moretti",
+        "email": "giulia.moretti@gmail.com",
+        "telefono": "+39 347 1234567",
+        "indirizzo": "Via Roma 10",
+        "citta": "Milano",
+        "cap": "20121",
+        "provincia": "MI",
+        "codiceFiscale": "MRTGLI90A41F205X",
+        "richiestaFattura": false,
+        "nomeEvento": "Matrimonio Test E2E",
+        "dataEvento": "2026-09-20"
+      },
+      "album": {
+        "formato": "30x30",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "personalizzazioneFodera": "",
+        "modello": "Wood",
+        "materiale": "Rustic",
+        "colore": "Tortora",
+        "personalizzazioneCover": "Nessuna",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "printFiles": [
+          {
+            "id": "pf-1",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-1.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-2",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-2.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-3",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-3.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-4",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-4.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-5",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-5.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-6",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-6.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-7",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-7.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-8",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-8.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-9",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-9.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-10",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-10.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-11",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-11.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-12",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-12.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-13",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-13.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-14",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-14.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-15",
+            "uploadId": "upl-1796459074096-bd11fd78edee",
+            "name": "photo-15.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          }
+        ]
+      },
+      "miniAlbum": {
+        "enabled": false,
+        "quantity": 0,
+        "formato": "20x20",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "informazioniAggiuntive": "",
+        "abbinatoCover": true,
+        "modello": "",
+        "materiale": "",
+        "colore": "",
+        "personalizzazioneCover": "",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "pricePerUnit": 0
+      },
+      "packagings": [],
+      "photoGroups": [
+        {
+          "id": "pg-1",
+          "label": "Gruppo 1",
+          "formato": "15x21",
+          "carta": "Fineart",
+          "quantity": 2,
+          "packagingModello": "Nessuna",
+          "packagingMateriale": "",
+          "packagingColore": "",
+          "packagingQuantity": 1,
+          "indicazioni": "Bordo bianco 5mm",
+          "files": [
+            {
+              "id": "sf-1",
+              "uploadId": "upl-1796459074096-bd11fd78edee",
+              "name": "test-album-master.jpg",
+              "sizeBytes": 4133,
+              "integrityStatus": "verified"
+            }
+          ],
+          "unitPrice": 3.5,
+          "totalPrice": 7
+        }
+      ],
+      "utmSource": "direct",
+      "discountAmount": 0,
+      "subtotal": 322,
+      "taxAmount": 58.07,
+      "totalAmount": 322,
+      "paymentMethod": "stripe",
+      "paymentStatus": "paid",
+      "idempotencyKey": "test-idemp-1796459074187",
+      "termsAcceptedAt": "2026-12-05T08:24:34.187Z",
+      "pdfGenerated": true,
+      "needsManualLayout": true,
+      "noteInterne": [],
+      "appliedPriceList": "affiliated_client",
+      "prioritySurchargeAmount": 0,
+      "approvedForProduction": true,
+      "modificationRequest": {
+        "status": "resolved",
+        "message": "Correzione testo dorsino",
+        "requestedAt": "2026-12-05T08:24:34.417Z",
+        "requestedBy": "Giulia Moretti (giulia.moretti@gmail.com)",
+        "resolvedAt": "2026-12-05T08:24:34.428Z",
+        "resolvedBy": "Amministrazione Bottega Liber"
+      },
+      "uploadRegistry": [
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        },
+        {
+          "uploadId": "upl-1796459074096-bd11fd78edee",
+          "scope": "photo_group",
+          "groupId": "pg-1",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:24:34.121Z"
+        }
+      ],
+      "approvedForProductionAt": "2026-12-05T08:24:34.357Z",
+      "approvedForProductionBy": "Amministrazione Bottega Liber",
+      "draftApproval": {
+        "approvedAt": "2026-12-05T08:24:34.399Z",
+        "approvedByUserId": "user-client-1",
+        "approvedByName": "Giulia Moretti"
+      }
+    },
+    {
+      "id": "ord-e2e-1796459032572",
+      "orderNumber": "BL-2026-000105",
+      "createdAt": "2026-12-05T08:23:52.577Z",
+      "updatedAt": "2026-12-05T08:23:52.665Z",
+      "status": "ready",
+      "priority": "urgent",
+      "layoutMode": "bottega_liber",
+      "layoutStatus": "bozza_approvata",
+      "customer": {
+        "nomeCliente": "Giulia Moretti",
+        "email": "giulia.moretti@gmail.com",
+        "telefono": "+39 347 1234567",
+        "indirizzo": "Via Roma 10",
+        "citta": "Milano",
+        "cap": "20121",
+        "provincia": "MI",
+        "codiceFiscale": "MRTGLI90A41F205X",
+        "richiestaFattura": false,
+        "nomeEvento": "Matrimonio Test E2E",
+        "dataEvento": "2026-09-20"
+      },
+      "album": {
+        "formato": "30x30",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "personalizzazioneFodera": "",
+        "modello": "Wood",
+        "materiale": "Rustic",
+        "colore": "Tortora",
+        "personalizzazioneCover": "Nessuna",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "printFiles": [
+          {
+            "id": "pf-1",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-1.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-2",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-2.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-3",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-3.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-4",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-4.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-5",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-5.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-6",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-6.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-7",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-7.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-8",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-8.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-9",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-9.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-10",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-10.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-11",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-11.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-12",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-12.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-13",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-13.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-14",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-14.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-15",
+            "uploadId": "upl-1796459032535-b63c1b5f1932",
+            "name": "photo-15.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          }
+        ]
+      },
+      "miniAlbum": {
+        "enabled": false,
+        "quantity": 0,
+        "formato": "20x20",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "informazioniAggiuntive": "",
+        "abbinatoCover": true,
+        "modello": "",
+        "materiale": "",
+        "colore": "",
+        "personalizzazioneCover": "",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "pricePerUnit": 0
+      },
+      "packagings": [],
+      "photoGroups": [
+        {
+          "id": "pg-1",
+          "label": "Gruppo 1",
+          "formato": "15x21",
+          "carta": "Fineart",
+          "quantity": 2,
+          "packagingModello": "Nessuna",
+          "packagingMateriale": "",
+          "packagingColore": "",
+          "packagingQuantity": 1,
+          "indicazioni": "Bordo bianco 5mm",
+          "files": [
+            {
+              "id": "sf-1",
+              "uploadId": "upl-1796459032535-b63c1b5f1932",
+              "name": "test-album-master.jpg",
+              "sizeBytes": 4133,
+              "integrityStatus": "verified"
+            }
+          ],
+          "unitPrice": 3.5,
+          "totalPrice": 7
+        }
+      ],
+      "utmSource": "direct",
+      "discountAmount": 0,
+      "subtotal": 322,
+      "taxAmount": 58.07,
+      "totalAmount": 322,
+      "paymentMethod": "stripe",
+      "paymentStatus": "paid",
+      "idempotencyKey": "test-idemp-1796459032572",
+      "termsAcceptedAt": "2026-12-05T08:23:52.573Z",
+      "pdfGenerated": true,
+      "needsManualLayout": true,
+      "noteInterne": [],
+      "appliedPriceList": "affiliated_client",
+      "prioritySurchargeAmount": 0,
+      "approvedForProduction": true,
+      "modificationRequest": {
+        "status": "resolved",
+        "message": "Correzione testo dorsino",
+        "requestedAt": "2026-12-05T08:23:52.648Z",
+        "requestedBy": "Giulia Moretti (giulia.moretti@gmail.com)",
+        "resolvedAt": "2026-12-05T08:23:52.659Z",
+        "resolvedBy": "Amministrazione Bottega Liber"
+      },
+      "uploadRegistry": [
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        },
+        {
+          "uploadId": "upl-1796459032535-b63c1b5f1932",
+          "scope": "photo_group",
+          "groupId": "pg-1",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:52.551Z"
+        }
+      ],
+      "approvedForProductionAt": "2026-12-05T08:23:52.608Z",
+      "approvedForProductionBy": "Amministrazione Bottega Liber",
+      "draftApproval": {
+        "approvedAt": "2026-12-05T08:23:52.636Z",
+        "approvedByUserId": "user-client-1",
+        "approvedByName": "Giulia Moretti"
+      }
+    },
+    {
+      "id": "ord-e2e-1796459000097",
+      "orderNumber": "BL-2026-000104",
+      "createdAt": "2026-12-05T08:23:20.104Z",
+      "updatedAt": "2026-12-05T08:23:20.179Z",
+      "status": "ready",
+      "priority": "high",
+      "layoutMode": "bottega_liber",
+      "layoutStatus": "bozza_approvata",
+      "customer": {
+        "nomeCliente": "Giulia Moretti",
+        "email": "giulia.moretti@gmail.com",
+        "telefono": "+39 347 1234567",
+        "indirizzo": "Via Roma 10",
+        "citta": "Milano",
+        "cap": "20121",
+        "provincia": "MI",
+        "codiceFiscale": "MRTGLI90A41F205X",
+        "richiestaFattura": false,
+        "nomeEvento": "Matrimonio Test E2E",
+        "dataEvento": "2026-09-20"
+      },
+      "album": {
+        "formato": "30x30",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "personalizzazioneFodera": "",
+        "modello": "Wood",
+        "materiale": "Rustic",
+        "colore": "Tortora",
+        "personalizzazioneCover": "Nessuna",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "printFiles": [
+          {
+            "id": "pf-1",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-1.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-2",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-2.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-3",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-3.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-4",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-4.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-5",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-5.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-6",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-6.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-7",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-7.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-8",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-8.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-9",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-9.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-10",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-10.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-11",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-11.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-12",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-12.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-13",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-13.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-14",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-14.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          },
+          {
+            "id": "pf-15",
+            "uploadId": "upl-1796459000052-7e4c421708c4",
+            "name": "photo-15.jpg",
+            "sizeBytes": 4133,
+            "integrityStatus": "verified"
+          }
+        ]
+      },
+      "miniAlbum": {
+        "enabled": false,
+        "quantity": 0,
+        "formato": "20x20",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 30,
+        "informazioniAggiuntive": "",
+        "abbinatoCover": true,
+        "modello": "",
+        "materiale": "",
+        "colore": "",
+        "personalizzazioneCover": "",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "pricePerUnit": 0
+      },
+      "packagings": [],
+      "photoGroups": [
+        {
+          "id": "pg-1",
+          "label": "Gruppo 1",
+          "formato": "15x21",
+          "carta": "Fineart",
+          "quantity": 2,
+          "packagingModello": "Nessuna",
+          "packagingMateriale": "",
+          "packagingColore": "",
+          "packagingQuantity": 1,
+          "indicazioni": "Bordo bianco 5mm",
+          "files": [
+            {
+              "id": "sf-1",
+              "uploadId": "upl-1796459000052-7e4c421708c4",
+              "name": "test-album-master.jpg",
+              "sizeBytes": 4133,
+              "integrityStatus": "verified"
+            }
+          ],
+          "unitPrice": 3.5,
+          "totalPrice": 7
+        }
+      ],
+      "utmSource": "direct",
+      "discountAmount": 0,
+      "subtotal": 322,
+      "taxAmount": 58.07,
+      "totalAmount": 322,
+      "paymentMethod": "stripe",
+      "paymentStatus": "paid",
+      "idempotencyKey": "test-idemp-1796459000097",
+      "termsAcceptedAt": "2026-12-05T08:23:20.098Z",
+      "pdfGenerated": true,
+      "needsManualLayout": true,
+      "noteInterne": [],
+      "appliedPriceList": "affiliated_client",
+      "prioritySurchargeAmount": 0,
+      "approvedForProduction": true,
+      "modificationRequest": {
+        "status": "resolved",
+        "message": "Correzione testo dorsino",
+        "requestedAt": "2026-12-05T08:23:20.162Z",
+        "requestedBy": "Giulia Moretti (giulia.moretti@gmail.com)",
+        "resolvedAt": "2026-12-05T08:23:20.173Z",
+        "resolvedBy": "Amministrazione Bottega Liber"
+      },
+      "uploadRegistry": [
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "album",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        },
+        {
+          "uploadId": "upl-1796459000052-7e4c421708c4",
+          "scope": "photo_group",
+          "groupId": "pg-1",
+          "fileName": "test-album-master.jpg",
+          "expectedBytes": 4133,
+          "receivedBytes": 4133,
+          "integrityStatus": "verified",
+          "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "dropboxStatus": "local_staging",
+          "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+          "uploadedAt": "2026-12-05T08:23:20.074Z"
+        }
+      ],
+      "approvedForProductionAt": "2026-12-05T08:23:20.134Z",
+      "approvedForProductionBy": "Amministrazione Bottega Liber",
+      "draftApproval": {
+        "approvedAt": "2026-12-05T08:23:20.154Z",
+        "approvedByUserId": "user-client-1",
+        "approvedByName": "Giulia Moretti"
+      }
+    },
+    {
+      "id": "ord-101",
+      "orderNumber": "BL-2026-000101",
+      "createdAt": "2026-11-18T10:14:00Z",
+      "updatedAt": "2026-12-05T06:08:51.230Z",
+      "status": "in_layout",
+      "customer": {
+        "nomeCliente": "Giulia & Alessandro Moretti",
+        "email": "giulia.moretti@gmail.com",
+        "telefono": "+39 340 1234567",
+        "indirizzo": "Via Garibaldi 42",
+        "citta": "Firenze",
+        "cap": "50123",
+        "provincia": "FI",
+        "codiceFiscale": "MRTGLI88A41D612K",
+        "richiestaFattura": false,
+        "nomeEvento": "Matrimonio Giulia & Alessandro",
+        "dataEvento": "2026-09-12"
+      },
+      "layoutMode": "ready_file",
+      "album": {
+        "formato": "30x30",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 34,
+        "personalizzazioneFodera": "Iniziali dorate G&A",
+        "modello": "Wood",
+        "materiale": "Rustic",
+        "colore": "Tortora",
+        "personalizzazioneCover": "Laser",
+        "fontSelect": "Mirrabella",
+        "indicazioniPersonalizzazione": "Incisione laser: Giulia & Alessandro - 12 Settembre 2026",
+        "printFiles": []
+      },
+      "miniAlbum": {
+        "enabled": true,
+        "quantity": 2,
+        "formato": "20x20",
+        "tipologiaBlocco": "Traditional",
+        "tipologiaCarta": "Fineart",
+        "numeroInterni": 34,
+        "informazioniAggiuntive": "Coppia album genitori identica all album sposi",
+        "abbinatoCover": true,
+        "modello": "Wood",
+        "materiale": "Rustic",
+        "colore": "Tortora",
+        "personalizzazioneCover": "Laser",
+        "fontSelect": "Mirrabella",
+        "indicazioniPersonalizzazione": "Giulia & Alessandro",
+        "pricePerUnit": 87.5
+      },
+      "packagings": [
+        {
+          "id": "pkg-1",
+          "modello": "WOODBOX",
+          "materiale": "Rustic",
+          "colore": "Tortora",
+          "quantity": 1,
+          "info": "Cofanetto legno con chiusura magnetica per album sposi 30x30",
+          "pricePerUnit": 55
+        }
+      ],
+      "photoGroups": [],
+      "referralCode": "LUCE26",
+      "photographerId": "photo-1",
+      "photographerStudioName": "Studio Fotografico Luce & Ombre",
+      "utmSource": "photographer_referral",
+      "discountAmount": 0,
+      "subtotal": 565,
+      "taxAmount": 101.89,
+      "totalAmount": 565,
+      "paymentMethod": "stripe",
+      "paymentStatus": "paid",
+      "noteInterne": [
+        "File di stampa verificati, risoluzione ottima.",
+        "Incisione legno programmata per venerdì.",
+        "Stato modificato in: in_layout"
+      ],
+      "pdfGenerated": true,
+      "needsManualLayout": false,
+      "priority": "normal",
+      "approvedForProduction": true
+    },
+    {
+      "id": "ord-102",
+      "orderNumber": "BL-2026-000102",
+      "createdAt": "2026-11-19T16:30:00Z",
+      "updatedAt": "2026-12-03T17:13:37.701Z",
+      "status": "in_production",
+      "customer": {
+        "nomeCliente": "Francesca De Luca",
+        "email": "f.deluca@outlook.it",
+        "telefono": "+39 333 9876543",
+        "indirizzo": "Corso Vittorio Emanuele 110",
+        "citta": "Bari",
+        "cap": "70122",
+        "provincia": "BA",
+        "codiceFiscale": "DLCFNC90T55A662X",
+        "richiestaFattura": true,
+        "partitaIva": "07891230721",
+        "codiceSdi": "M5UXCR1",
+        "nomeEvento": "Battesimo Edoardo",
+        "dataEvento": "2026-10-04"
+      },
+      "layoutMode": "bottega_liber",
+      "album": {
+        "formato": "25x25",
+        "tipologiaBlocco": "Photobook",
+        "tipologiaCarta": "SuperiorMatte",
+        "numeroInterni": 30,
+        "personalizzazioneFodera": "",
+        "modello": "Apulia",
+        "materiale": "Canvas",
+        "colore": "Sabbia",
+        "personalizzazioneCover": "Pumo (Azzurro)",
+        "fontSelect": "Baskerville",
+        "indicazioniPersonalizzazione": "Edoardo - Il mio primo anno",
+        "printFiles": []
+      },
+      "miniAlbum": {
+        "enabled": false,
+        "quantity": 0,
+        "formato": "20x20",
+        "tipologiaBlocco": "Photobook",
+        "tipologiaCarta": "SuperiorMatte",
+        "numeroInterni": 30,
+        "informazioniAggiuntive": "",
+        "abbinatoCover": true,
+        "modello": "",
+        "materiale": "",
+        "colore": "",
+        "personalizzazioneCover": "",
+        "fontSelect": "",
+        "indicazioniPersonalizzazione": "",
+        "pricePerUnit": 0
+      },
+      "packagings": [
+        {
+          "id": "pkg-2",
+          "modello": "PAPER BOX",
+          "materiale": "Carta",
+          "colore": "Basic",
+          "quantity": 1,
+          "info": "Scatola rigida su misura",
+          "pricePerUnit": 30
+        }
+      ],
+      "photoGroups": [
+        {
+          "id": "fs-1",
+          "label": "Stampe ricordo per nonni",
+          "formato": "15x21",
+          "carta": "SuperiorMatte",
+          "quantity": 2,
+          "packagingModello": "COTTON BAG",
+          "packagingMateriale": "Cotone",
+          "packagingColore": "Naturale",
+          "packagingQuantity": 2,
+          "indicazioni": "Stampe con bordino bianco 3mm",
+          "files": [],
+          "unitPrice": 2.5,
+          "totalPrice": 45
+        }
+      ],
+      "utmSource": "instagram",
+      "discountAmount": 0,
+      "subtotal": 420,
+      "taxAmount": 75.74,
+      "totalAmount": 420,
+      "paymentMethod": "stripe",
+      "paymentStatus": "paid",
+      "noteInterne": [
+        "Cliente ha richiesto layout minimalista con pochi scatti per pagina.",
+        "Stato modificato in: in_production"
+      ],
+      "pdfGenerated": true,
+      "needsManualLayout": true,
+      "priority": "normal",
+      "approvedForProduction": true
+    }
+  ],
+  "priceLists": [
+    {
+      "id": "plist-standard",
+      "code": "standard_public",
+      "name": "Listino Privati Standard",
+      "targetRole": "private_client",
+      "discountType": "percentage",
+      "discountValue": 0,
+      "discountPercent": 0,
+      "includedProductIds": [],
+      "productOverrides": {},
+      "status": "active",
+      "description": "Tariffario base per clienti privati senza affiliazione diretta.",
+      "isDefault": true
+    },
+    {
+      "id": "plist-affiliated",
+      "code": "affiliated_client",
+      "name": "Listino Clienti Affiliati (-10%)",
+      "targetRole": "private_client",
+      "discountType": "percentage",
+      "discountValue": 10,
+      "discountPercent": 10,
+      "includedProductIds": [],
+      "productOverrides": {},
+      "status": "active",
+      "description": "Riservato ai clienti privati collegati a un codice referral fotografo.",
+      "isDefault": false
+    },
+    {
+      "id": "plist-b2b-base",
+      "code": "photographer_b2b",
+      "name": "Listino Fotografi Base (-25%)",
+      "targetRole": "photographer",
+      "discountType": "percentage",
+      "discountValue": 25,
+      "discountPercent": 25,
+      "includedProductIds": [],
+      "productOverrides": {},
+      "status": "active",
+      "description": "Tariffario riservato per studi fotografici accreditati.",
+      "isDefault": true
+    },
+    {
+      "id": "plist-b2b-gold",
+      "code": "photographer_gold",
+      "name": "Listino Fotografi Gold (-30%)",
+      "targetRole": "photographer",
+      "discountType": "percentage",
+      "discountValue": 30,
+      "discountPercent": 30,
+      "includedProductIds": [],
+      "productOverrides": {},
+      "status": "active",
+      "description": "Tariffario premium per studi ad alto volume.",
+      "isDefault": false
+    },
+    {
+      "id": "plist-wedding-planner",
+      "code": "wedding_planner_pro",
+      "name": "Listino Wedding Planner (-20%)",
+      "targetRole": "wedding_planner",
+      "discountType": "percentage",
+      "discountValue": 20,
+      "discountPercent": 20,
+      "includedProductIds": [],
+      "productOverrides": {},
+      "status": "active",
+      "description": "Condizioni dedicate per agenzie e wedding planner.",
+      "isDefault": false
+    },
+    {
+      "id": "plist-promo-fiera",
+      "code": "promo_fiera_2026",
+      "name": "Listino Promo Stagionale (-15%)",
+      "targetRole": "promo",
+      "discountType": "percentage",
+      "discountValue": 15,
+      "discountPercent": 15,
+      "validFrom": "2026-01-01",
+      "validTo": "2026-12-31",
+      "includedProductIds": [],
+      "productOverrides": {},
+      "status": "active",
+      "description": "Campagna promo temporanea con validità annuale.",
+      "isDefault": false
+    }
+  ],
+  "catalog": {
+    "formats": [
+      {
+        "id": "20x20",
+        "label": "20x20",
+        "orientation": "quadrato",
+        "widthMm": 200,
+        "heightMm": 200,
+        "minDpi": 250,
+        "basePrice": 190,
+        "photographerPrice": 140,
+        "active": true
+      },
+      {
+        "id": "25x25",
+        "label": "25x25",
+        "orientation": "quadrato",
+        "widthMm": 250,
+        "heightMm": 250,
+        "minDpi": 250,
+        "basePrice": 240,
+        "photographerPrice": 180,
+        "active": true
+      },
+      {
+        "id": "30x30",
+        "label": "30x30",
+        "orientation": "quadrato",
+        "widthMm": 300,
+        "heightMm": 300,
+        "minDpi": 250,
+        "basePrice": 290,
+        "photographerPrice": 220,
+        "active": true
+      },
+      {
+        "id": "35x35",
+        "label": "35x35",
+        "orientation": "quadrato",
+        "widthMm": 350,
+        "heightMm": 350,
+        "minDpi": 250,
+        "basePrice": 350,
+        "photographerPrice": 265,
+        "active": true
+      },
+      {
+        "id": "15x20",
+        "label": "15x20",
+        "orientation": "verticale",
+        "widthMm": 150,
+        "heightMm": 200,
+        "minDpi": 250,
+        "basePrice": 175,
+        "photographerPrice": 130,
+        "active": true
+      },
+      {
+        "id": "20x30 verticale",
+        "label": "20x30 verticale",
+        "orientation": "verticale",
+        "widthMm": 200,
+        "heightMm": 300,
+        "minDpi": 250,
+        "basePrice": 250,
+        "photographerPrice": 190,
+        "active": true
+      },
+      {
+        "id": "25x30",
+        "label": "25x30",
+        "orientation": "verticale",
+        "widthMm": 250,
+        "heightMm": 300,
+        "minDpi": 250,
+        "basePrice": 280,
+        "photographerPrice": 210,
+        "active": true
+      },
+      {
+        "id": "30x40",
+        "label": "30x40",
+        "orientation": "verticale",
+        "widthMm": 300,
+        "heightMm": 400,
+        "minDpi": 250,
+        "basePrice": 380,
+        "photographerPrice": 290,
+        "active": true
+      },
+      {
+        "id": "20x15",
+        "label": "20x15",
+        "orientation": "orizzontale",
+        "widthMm": 200,
+        "heightMm": 150,
+        "minDpi": 250,
+        "basePrice": 175,
+        "photographerPrice": 130,
+        "active": true
+      },
+      {
+        "id": "30x20 orizzontale",
+        "label": "30x20 orizzontale",
+        "orientation": "orizzontale",
+        "widthMm": 300,
+        "heightMm": 200,
+        "minDpi": 250,
+        "basePrice": 250,
+        "photographerPrice": 190,
+        "active": true
+      },
+      {
+        "id": "30x25",
+        "label": "30x25",
+        "orientation": "orizzontale",
+        "widthMm": 300,
+        "heightMm": 250,
+        "minDpi": 250,
+        "basePrice": 280,
+        "photographerPrice": 210,
+        "active": true
+      },
+      {
+        "id": "35x25",
+        "label": "35x25",
+        "orientation": "orizzontale",
+        "widthMm": 350,
+        "heightMm": 250,
+        "minDpi": 250,
+        "basePrice": 320,
+        "photographerPrice": 240,
+        "active": true
+      },
+      {
+        "id": "40x30",
+        "label": "40x30",
+        "orientation": "orizzontale",
+        "widthMm": 400,
+        "heightMm": 300,
+        "minDpi": 250,
+        "basePrice": 380,
+        "photographerPrice": 290,
+        "active": true
+      }
+    ],
+    "blockTypes": [
+      {
+        "id": "Traditional",
+        "label": "Traditional (Pagine Cartonate)",
+        "description": "Stampa montata su cartoncino rigido con velina protettiva tra i fogli",
+        "priceDelta": 0,
+        "active": true
+      },
+      {
+        "id": "Photobook",
+        "label": "Photobook (Stampa Continua Panoramica)",
+        "description": "Apertura piatta a 180° ideale per panoramiche a doppia pagina senza interruzioni",
+        "priceDelta": 0,
+        "active": true
+      }
+    ],
+    "papers": [
+      {
+        "id": "Lux",
+        "label": "Carta Fotografica Lux (HD Satin)",
+        "description": "Finitura satinata ad altissima definizione con riflesso morbido",
+        "priceDelta": 0,
+        "photographerPriceDelta": 0,
+        "active": true
+      },
+      {
+        "id": "SuperiorMatte",
+        "label": "Superior Matte (Opaca vellutata)",
+        "description": "Profondità cromatica calda e vellutata al tatto, antiriflesso",
+        "priceDelta": 20,
+        "photographerPriceDelta": 15,
+        "active": true
+      },
+      {
+        "id": "Fineart",
+        "label": "Cotone Fine Art Museum Grade (100% Cotone)",
+        "description": "Carta cotone naturale con texture artistica e resa museale",
+        "priceDelta": 45,
+        "photographerPriceDelta": 34,
+        "active": true
+      }
+    ],
+    "models": [
+      {
+        "id": "Reef",
+        "name": "Reef",
+        "description": "Design essenziale, rifinitura sartoriale su pelli e tessuti pregiati",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Elegance",
+          "Maya",
+          "Pull Up",
+          "Brina"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Clichè",
+          "Transfer Oro",
+          "Transfer Argento",
+          "Logo Cliente",
+          "Laser"
+        ],
+        "active": true
+      },
+      {
+        "id": "Salt",
+        "name": "Salt",
+        "description": "Linea contemporanea con opzione finestratura plexiglass e doppi tessuti",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Maya",
+          "Elegance",
+          "Pull Up",
+          "Brina",
+          "Velvet",
+          "Rustic",
+          "Jeans"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Clichè",
+          "Transfer Oro",
+          "Transfer Argento",
+          "Plexi 6x6",
+          "Logo Cliente"
+        ],
+        "active": true
+      },
+      {
+        "id": "Grape",
+        "name": "Grape",
+        "description": "Stile materico in pelle stone e venature artigianali",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Stone",
+          "Elegance",
+          "Maya",
+          "Pull Up",
+          "Brina"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Clichè",
+          "Transfer Oro",
+          "Transfer Argento",
+          "Logo Cliente"
+        ],
+        "active": true
+      },
+      {
+        "id": "Wood",
+        "name": "Wood",
+        "description": "Copertina con inserto in vero legno massello inciso al laser",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Elegance",
+          "Maya",
+          "Pull Up",
+          "Brina",
+          "Velvet",
+          "Rustic",
+          "Jeans"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Laser",
+          "Logo Cliente"
+        ],
+        "active": true
+      },
+      {
+        "id": "Apulia",
+        "name": "Apulia",
+        "description": "Ispirazione mediterranea con pumo pugliese in ceramica o cactus",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Brina",
+          "Elegance",
+          "Maya",
+          "Pull Up",
+          "Canvas"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Pumo (Azzurro)",
+          "Pumo (Bianco)",
+          "Pumo (Giallo Ocra)",
+          "Pumo (Verde Rosa)",
+          "Cactus Verde"
+        ],
+        "active": true
+      },
+      {
+        "id": "Hamlet",
+        "name": "Hamlet",
+        "description": "Eleganza in puro canvas con finestra foto panoramica 7x21",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Canvas"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Foto (7x21)"
+        ],
+        "active": true
+      },
+      {
+        "id": "Sea",
+        "name": "Sea",
+        "description": "Velluti morbidi e cotoni naturali dalle tonalità marine",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Velvet",
+          "Canvas",
+          "Jeans",
+          "Rustic"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Clichè",
+          "Transfer Oro",
+          "Transfer Argento"
+        ],
+        "active": true
+      },
+      {
+        "id": "Port",
+        "name": "Port",
+        "description": "Texture rustiche e jeans con placca logo centrale 8x8",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Rustic",
+          "Jeans",
+          "Canvas",
+          "Velvet",
+          "Elegance",
+          "Maya",
+          "Pull Up",
+          "Brina"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Logo (8x8)"
+        ],
+        "active": true
+      },
+      {
+        "id": "Three",
+        "name": "Three",
+        "description": "Copertina grafica interamente plastificata e laminata",
+        "basePriceDelta": 0,
+        "allowedMaterials": [
+          "Carta Plastificata"
+        ],
+        "allowedCustomizations": [
+          "Nessuna",
+          "Grafica",
+          "Transfer Oro",
+          "Transfer Argento"
+        ],
+        "active": true
+      }
+    ],
+    "materials": [
+      {
+        "id": "mat-elegance",
+        "name": "Elegance",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Bianco",
+            "active": true
+          },
+          {
+            "name": "Canapa",
+            "active": true
+          },
+          {
+            "name": "Ice",
+            "active": true
+          },
+          {
+            "name": "Tabacco",
+            "active": true
+          },
+          {
+            "name": "Petrolio",
+            "active": true
+          },
+          {
+            "name": "Olive",
+            "active": true
+          },
+          {
+            "name": "Bianco Ottico",
+            "active": true
+          },
+          {
+            "name": "Brown",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-maya",
+        "name": "Maya",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Pietra",
+            "active": true
+          },
+          {
+            "name": "Cognac",
+            "active": true
+          },
+          {
+            "name": "Brown",
+            "active": true
+          },
+          {
+            "name": "Champagne",
+            "active": true
+          },
+          {
+            "name": "Muschio",
+            "active": true
+          },
+          {
+            "name": "Blu",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-stone",
+        "name": "Stone",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Cuoio",
+            "active": true
+          },
+          {
+            "name": "Grey",
+            "active": true
+          },
+          {
+            "name": "Rye",
+            "active": true
+          },
+          {
+            "name": "Barley",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-velvet",
+        "name": "Velvet",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Grey",
+            "active": true
+          },
+          {
+            "name": "Green",
+            "active": true
+          },
+          {
+            "name": "Nature",
+            "active": true
+          },
+          {
+            "name": "Deep Rose",
+            "active": true
+          },
+          {
+            "name": "Baby Blue",
+            "active": true
+          },
+          {
+            "name": "Honey",
+            "active": true
+          },
+          {
+            "name": "Sand",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-rustic",
+        "name": "Rustic",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Bianco lana",
+            "active": true
+          },
+          {
+            "name": "Sabbia",
+            "active": true
+          },
+          {
+            "name": "Tortora",
+            "active": true
+          },
+          {
+            "name": "Grigio",
+            "active": true
+          },
+          {
+            "name": "Rosa",
+            "active": true
+          },
+          {
+            "name": "Verde",
+            "active": true
+          },
+          {
+            "name": "Blu",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-canvas",
+        "name": "Canvas",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Arancio",
+            "active": true
+          },
+          {
+            "name": "Crema",
+            "active": true
+          },
+          {
+            "name": "Grigio",
+            "active": true
+          },
+          {
+            "name": "Sabbia",
+            "active": true
+          },
+          {
+            "name": "Marrone",
+            "active": true
+          },
+          {
+            "name": "Ocra",
+            "active": true
+          },
+          {
+            "name": "Verde",
+            "active": true
+          },
+          {
+            "name": "Viola",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-pull-up",
+        "name": "Pull Up",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Brown",
+            "active": true
+          },
+          {
+            "name": "Cognac",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-brina",
+        "name": "Brina",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Perla",
+            "active": true
+          },
+          {
+            "name": "Cammello",
+            "active": true
+          },
+          {
+            "name": "Marmotta",
+            "active": true
+          },
+          {
+            "name": "Caffè",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-jeans",
+        "name": "Jeans",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Stone",
+            "active": true
+          },
+          {
+            "name": "Snow",
+            "active": true
+          },
+          {
+            "name": "Sand",
+            "active": true
+          },
+          {
+            "name": "Dolphin",
+            "active": true
+          },
+          {
+            "name": "Pink",
+            "active": true
+          },
+          {
+            "name": "Atlantic",
+            "active": true
+          },
+          {
+            "name": "Deep Green",
+            "active": true
+          }
+        ],
+        "active": true
+      },
+      {
+        "id": "mat-carta-plastificata",
+        "name": "Carta Plastificata",
+        "scope": "both",
+        "priceDelta": 0,
+        "colors": [
+          {
+            "name": "Grafica Personalizzata",
+            "active": true
+          }
+        ],
+        "active": true
+      }
+    ],
+    "customizations": [
+      {
+        "id": "cust-nessuna",
+        "name": "Nessuna",
+        "description": "Copertina pulita senza incisioni o applicazioni.",
+        "priceDelta": 0,
+        "photographerPriceDelta": 0,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-clich-",
+        "name": "Clichè",
+        "description": "Stampa tradizionale a caldo con matrice in ottone.",
+        "priceDelta": 40,
+        "photographerPriceDelta": 30,
+        "requiresText": true,
+        "requiresLogo": true,
+        "active": true
+      },
+      {
+        "id": "cust-transfer-oro",
+        "name": "Transfer Oro",
+        "description": "Stampa laminata in lamina oro lucido o satinato.",
+        "priceDelta": 25,
+        "photographerPriceDelta": 19,
+        "requiresText": true,
+        "requiresLogo": true,
+        "active": true
+      },
+      {
+        "id": "cust-transfer-argento",
+        "name": "Transfer Argento",
+        "description": "Stampa laminata in lamina argento.",
+        "priceDelta": 25,
+        "photographerPriceDelta": 19,
+        "requiresText": true,
+        "requiresLogo": true,
+        "active": true
+      },
+      {
+        "id": "cust-logo-cliente",
+        "name": "Logo Cliente",
+        "description": "Applicazione logo personale dello studio o degli sposi.",
+        "priceDelta": 20,
+        "photographerPriceDelta": 15,
+        "requiresText": false,
+        "requiresLogo": true,
+        "active": true
+      },
+      {
+        "id": "cust-laser",
+        "name": "Laser",
+        "description": "Incisione laser di precisione su legno, pietra o pelle.",
+        "priceDelta": 15,
+        "photographerPriceDelta": 11,
+        "requiresText": true,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-plexi-6x6",
+        "name": "Plexi 6x6",
+        "description": "Inserto centrale fotografico protetto da plexiglass 6x6 cm.",
+        "priceDelta": 30,
+        "photographerPriceDelta": 23,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-pumo-azzurro-",
+        "name": "Pumo (Azzurro)",
+        "description": "Pumo pugliese artigianale in ceramica smaltata azzurra.",
+        "priceDelta": 35,
+        "photographerPriceDelta": 26,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-pumo-bianco-",
+        "name": "Pumo (Bianco)",
+        "description": "Pumo pugliese artigianale in ceramica bianca.",
+        "priceDelta": 35,
+        "photographerPriceDelta": 26,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-pumo-giallo-ocra-",
+        "name": "Pumo (Giallo Ocra)",
+        "description": "Pumo pugliese artigianale in ceramica ocra.",
+        "priceDelta": 35,
+        "photographerPriceDelta": 26,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-pumo-verde-rosa-",
+        "name": "Pumo (Verde Rosa)",
+        "description": "Pumo pugliese artigianale bicolore verde e rosa.",
+        "priceDelta": 35,
+        "photographerPriceDelta": 26,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-cactus-verde",
+        "name": "Cactus Verde",
+        "description": "Elemento decorativo in ceramica artigianale cactus verde.",
+        "priceDelta": 35,
+        "photographerPriceDelta": 26,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-foto-7x21-",
+        "name": "Foto (7x21)",
+        "description": "Finestratura panoramica 7x21 cm incassata nella copertina.",
+        "priceDelta": 30,
+        "photographerPriceDelta": 23,
+        "requiresText": false,
+        "requiresLogo": false,
+        "active": true
+      },
+      {
+        "id": "cust-logo-8x8-",
+        "name": "Logo (8x8)",
+        "description": "Placca centrale quadrata 8x8 cm personalizzata.",
+        "priceDelta": 25,
+        "photographerPriceDelta": 19,
+        "requiresText": false,
+        "requiresLogo": true,
+        "active": true
+      },
+      {
+        "id": "cust-grafica",
+        "name": "Grafica",
+        "description": "Copertina interamente illustrata con grafica ad hoc.",
+        "priceDelta": 20,
+        "photographerPriceDelta": 15,
+        "requiresText": true,
+        "requiresLogo": true,
+        "active": true
+      }
+    ],
+    "packagingCatalog": [
+      {
+        "id": "pkg-woodsuitecase",
+        "modello": "WOODSUITECASE",
+        "description": "Valigetta artigianale in vero legno massello con chiusura in metallo.",
+        "basePrice": 75,
+        "photographerPrice": 56,
+        "allowedMaterials": [
+          "Carta",
+          "Canvas",
+          "Rustic",
+          "Velvet",
+          "Jeans"
+        ],
+        "active": true
+      },
+      {
+        "id": "pkg-woodbox",
+        "modello": "WOODBOX",
+        "description": "Cofanetto rigido in legno naturale con coperchio personalizzabile.",
+        "basePrice": 55,
+        "photographerPrice": 42,
+        "allowedMaterials": [
+          "Carta",
+          "Canvas",
+          "Rustic",
+          "Velvet",
+          "Jeans"
+        ],
+        "active": true
+      },
+      {
+        "id": "pkg-woodlux",
+        "modello": "WOODLUX",
+        "description": "Box in legno con rivestimento esterno in tela o velluto a scelta.",
+        "basePrice": 65,
+        "photographerPrice": 49,
+        "allowedMaterials": [
+          "Carta",
+          "Canvas",
+          "Rustic",
+          "Velvet",
+          "Jeans"
+        ],
+        "active": true
+      },
+      {
+        "id": "pkg-plexibox",
+        "modello": "PLEXIBOX",
+        "description": "Custodia espositiva trasparente in plexiglass ad alto spessore.",
+        "basePrice": 55,
+        "photographerPrice": 42,
+        "allowedMaterials": [
+          "Carta"
+        ],
+        "active": true
+      },
+      {
+        "id": "pkg-paper-box",
+        "modello": "PAPER BOX",
+        "description": "Scatola rigida sartoriale rivestita in carta pregiata su misura.",
+        "basePrice": 30,
+        "photographerPrice": 22,
+        "allowedMaterials": [
+          "Carta"
+        ],
+        "active": true
+      },
+      {
+        "id": "pkg-essence",
+        "modello": "ESSENCE",
+        "description": "Custodia morbida sagomata in vera pelle Pull-Up o Elegance.",
+        "basePrice": 45,
+        "photographerPrice": 34,
+        "allowedMaterials": [
+          "Pull-Up",
+          "Elegance"
+        ],
+        "active": true
+      },
+      {
+        "id": "pkg-cotton-bag",
+        "modello": "COTTON BAG",
+        "description": "Sacca protettiva in cotone organico naturale con coulisse.",
+        "basePrice": 25,
+        "photographerPrice": 19,
+        "allowedMaterials": [
+          "Cotone"
+        ],
+        "active": true
+      }
+    ],
+    "singlePhotoFormats": [
+      {
+        "id": "10x15",
+        "label": "10x15 cm",
+        "unitPrice": 0.9,
+        "photographerPrice": 0.65,
+        "minWidthPx": 1180,
+        "minHeightPx": 1770,
+        "active": true
+      },
+      {
+        "id": "13x18",
+        "label": "13x18 cm",
+        "unitPrice": 1.4,
+        "photographerPrice": 1,
+        "minWidthPx": 1535,
+        "minHeightPx": 2125,
+        "active": true
+      },
+      {
+        "id": "15x21",
+        "label": "15x21 cm",
+        "unitPrice": 2.2,
+        "photographerPrice": 1.6,
+        "minWidthPx": 1770,
+        "minHeightPx": 2480,
+        "active": true
+      },
+      {
+        "id": "20x30",
+        "label": "20x30 cm",
+        "unitPrice": 4.8,
+        "photographerPrice": 3.5,
+        "minWidthPx": 2360,
+        "minHeightPx": 3540,
+        "active": true
+      },
+      {
+        "id": "30x20",
+        "label": "30x20 cm (Orizzontale)",
+        "unitPrice": 4.8,
+        "photographerPrice": 3.5,
+        "minWidthPx": 3540,
+        "minHeightPx": 2360,
+        "active": true
+      }
+    ],
+    "layoutModes": [
+      {
+        "id": "ready_file",
+        "title": "File già impaginato dal cliente",
+        "subtitle": "Prezzo base · Verifica automatica file",
+        "description": "Hai già pronto il file di stampa (PDF ad alta risoluzione o cartella con i file impaginati). Eseguiamo il controllo tecnico pre-stampa e procediamo con la produzione.",
+        "fee": 0,
+        "photographerFee": 0,
+        "active": true
+      },
+      {
+        "id": "bottega_liber",
+        "title": "Impaginazione curata da Bottega Liber",
+        "subtitle": "Servizio artigianale manuale · Bozza inclusa",
+        "description": "Carica semplicemente le tue foto originali. I nostri maestri impaginatori creeranno una narrazione visiva su misura e ti invieranno la bozza prima della stampa.",
+        "fee": 85,
+        "photographerFee": 64,
+        "active": true
+      }
+    ],
+    "extras": [
+      {
+        "id": "extra-usb-legno",
+        "name": "Chiavetta USB Legno + Incisione",
+        "category": "extra",
+        "description": "Chiavetta USB 3.0 32GB in legno di noce con cofanetto inciso coordinato.",
+        "basePrice": 28,
+        "photographerPrice": 20,
+        "variants": [
+          "Noce",
+          "Acero",
+          "Bianco Lino"
+        ],
+        "compatibilityRules": "Abbinabile a tutti i box Woodbox, Woodlux e Woodsuitcase",
+        "active": true
+      },
+      {
+        "id": "extra-velina-oro",
+        "name": "Velina Protettiva Intestata",
+        "category": "personalizzazioni",
+        "description": "Prima pagina in carta velina traslucida con nomi degli sposi e data evento.",
+        "basePrice": 15,
+        "photographerPrice": 11,
+        "variants": [
+          "Nero Opaco",
+          "Oro Caldo",
+          "Argento"
+        ],
+        "compatibilityRules": "Compatibile con rilegatura Traditional e Photobook",
+        "active": true
+      }
+    ]
+  },
+  "pricingRules": {
+    "includedPages": 30,
+    "extraPagePricePublic": 2.5,
+    "extraPagePricePhotographer": 2,
+    "miniAlbumBasePricePublic": 65,
+    "miniAlbumBasePricePhotographer": 48,
+    "miniAlbumPaperDeltaMultiplier": 0.5,
+    "taxRatePercent": 22,
+    "quantityTiers": [
+      {
+        "id": "tier-mini-2",
+        "label": "Coppia Mini Album Genitori (2+ pz)",
+        "minQuantity": 2,
+        "discountPercent": 0,
+        "appliesTo": "mini_album",
+        "active": true
+      },
+      {
+        "id": "tier-mini-4",
+        "label": "Set Famiglia Mini Album (4+ pz)",
+        "minQuantity": 4,
+        "discountPercent": 10,
+        "appliesTo": "mini_album",
+        "active": true
+      },
+      {
+        "id": "tier-stampe-20",
+        "label": "Volume Stampe Singole (20+ stampe)",
+        "minQuantity": 20,
+        "discountPercent": 10,
+        "appliesTo": "single_photos",
+        "active": true
+      }
+    ],
+    "surcharges": [
+      {
+        "id": "sur-urgente",
+        "name": "Lavorazione Prioritaria Express (7 gg)",
+        "type": "fixed",
+        "amount": 45,
+        "appliesTo": "all",
+        "active": false
+      }
+    ]
+  },
+  "coupons": [
+    {
+      "id": "coup-1",
+      "code": "BENVENUTO10",
+      "discountType": "percentage",
+      "value": 10,
+      "minOrderAmount": 150,
+      "validUntil": "2026-12-31",
+      "usageCount": 14,
+      "maxUsageLimit": 100,
+      "status": "active"
+    },
+    {
+      "id": "coup-2",
+      "code": "FIERA2026",
+      "discountType": "percentage",
+      "value": 15,
+      "minOrderAmount": 200,
+      "validUntil": "2026-09-30",
+      "usageCount": 28,
+      "maxUsageLimit": 50,
+      "status": "active"
+    },
+    {
+      "id": "coup-3",
+      "code": "PRIMAVERA50",
+      "discountType": "fixed",
+      "value": 50,
+      "minOrderAmount": 350,
+      "validUntil": "2026-06-30",
+      "usageCount": 8,
+      "maxUsageLimit": 30,
+      "status": "active"
+    }
+  ],
+  "leads": [],
+  "orderSequence": 107,
+  "uploads": {
+    "upl-1796458970716-29b22531f857": {
+      "uploadId": "upl-1796458970716-29b22531f857",
+      "ownerUserId": "user-client-1",
+      "ownerEmail": "giulia.moretti@gmail.com",
+      "fileName": "test-album-master.jpg",
+      "extension": ".jpg",
+      "mimeType": "image/jpeg",
+      "scope": "album",
+      "expectedBytes": 4133,
+      "receivedBytes": 4133,
+      "integrityStatus": "verified",
+      "partFileName": "test-album-master.jpg.part",
+      "finalFileName": "test-album-master.jpg",
+      "createdAt": "2026-12-05T08:22:50.716Z",
+      "localPath": "/uploads/upl-1796458970716-29b22531f857/test-album-master.jpg",
+      "completedAt": "2026-12-05T08:22:50.740Z",
+      "dropboxStatus": "local_staging",
+      "dropboxPath": "/BottegaLiber/upl-1796458970716-29b22531f857/test-album-master.jpg"
+    },
+    "upl-1796459000052-7e4c421708c4": {
+      "uploadId": "upl-1796459000052-7e4c421708c4",
+      "ownerUserId": "user-client-1",
+      "ownerEmail": "giulia.moretti@gmail.com",
+      "fileName": "test-album-master.jpg",
+      "extension": ".jpg",
+      "mimeType": "image/jpeg",
+      "scope": "album",
+      "expectedBytes": 4133,
+      "receivedBytes": 4133,
+      "integrityStatus": "verified",
+      "partFileName": "test-album-master.jpg.part",
+      "finalFileName": "test-album-master.jpg",
+      "createdAt": "2026-12-05T08:23:20.053Z",
+      "localPath": "/uploads/upl-1796459000052-7e4c421708c4/test-album-master.jpg",
+      "completedAt": "2026-12-05T08:23:20.074Z",
+      "dropboxStatus": "local_staging",
+      "dropboxPath": "/BottegaLiber/upl-1796459000052-7e4c421708c4/test-album-master.jpg"
+    },
+    "upl-1796459032535-b63c1b5f1932": {
+      "uploadId": "upl-1796459032535-b63c1b5f1932",
+      "ownerUserId": "user-client-1",
+      "ownerEmail": "giulia.moretti@gmail.com",
+      "fileName": "test-album-master.jpg",
+      "extension": ".jpg",
+      "mimeType": "image/jpeg",
+      "scope": "album",
+      "expectedBytes": 4133,
+      "receivedBytes": 4133,
+      "integrityStatus": "verified",
+      "partFileName": "test-album-master.jpg.part",
+      "finalFileName": "test-album-master.jpg",
+      "createdAt": "2026-12-05T08:23:52.537Z",
+      "localPath": "/uploads/upl-1796459032535-b63c1b5f1932/test-album-master.jpg",
+      "completedAt": "2026-12-05T08:23:52.551Z",
+      "dropboxStatus": "local_staging",
+      "dropboxPath": "/BottegaLiber/upl-1796459032535-b63c1b5f1932/test-album-master.jpg"
+    },
+    "upl-1796459074096-bd11fd78edee": {
+      "uploadId": "upl-1796459074096-bd11fd78edee",
+      "ownerUserId": "user-client-1",
+      "ownerEmail": "giulia.moretti@gmail.com",
+      "fileName": "test-album-master.jpg",
+      "extension": ".jpg",
+      "mimeType": "image/jpeg",
+      "scope": "album",
+      "expectedBytes": 4133,
+      "receivedBytes": 4133,
+      "integrityStatus": "verified",
+      "partFileName": "test-album-master.jpg.part",
+      "finalFileName": "test-album-master.jpg",
+      "createdAt": "2026-12-05T08:24:34.097Z",
+      "localPath": "/uploads/upl-1796459074096-bd11fd78edee/test-album-master.jpg",
+      "completedAt": "2026-12-05T08:24:34.121Z",
+      "dropboxStatus": "local_staging",
+      "dropboxPath": "/BottegaLiber/upl-1796459074096-bd11fd78edee/test-album-master.jpg"
+    },
+    "upl-1796459092833-370d51c4fa90": {
+      "uploadId": "upl-1796459092833-370d51c4fa90",
+      "ownerUserId": "user-client-1",
+      "ownerEmail": "giulia.moretti@gmail.com",
+      "fileName": "test-album-master.jpg",
+      "extension": ".jpg",
+      "mimeType": "image/jpeg",
+      "scope": "album",
+      "expectedBytes": 4133,
+      "receivedBytes": 4133,
+      "integrityStatus": "verified",
+      "partFileName": "test-album-master.jpg.part",
+      "finalFileName": "test-album-master.jpg",
+      "createdAt": "2026-12-05T08:24:52.835Z",
+      "localPath": "/uploads/upl-1796459092833-370d51c4fa90/test-album-master.jpg",
+      "completedAt": "2026-12-05T08:24:52.852Z",
+      "dropboxStatus": "local_staging",
+      "dropboxPath": "/BottegaLiber/upl-1796459092833-370d51c4fa90/test-album-master.jpg"
+    }
+  },
+  "adminAuditLogs": [
+    {
+      "id": "audit-1796459092931-9b9dff",
+      "timestamp": "2026-12-05T08:24:52.931Z",
+      "actorUserId": "user-admin",
+      "actorName": "Amministrazione Bottega Liber",
+      "actorEmail": "admin@bottegaliber.it",
+      "entityType": "order_priority",
+      "entityId": "ord-e2e-1796459092873",
+      "summary": "Priorità ordine BL-2026-000107 cambiata da high a urgent",
+      "beforeSummary": "high",
+      "afterSummary": "urgent"
+    },
+    {
+      "id": "audit-1796459074376-fdbad1",
+      "timestamp": "2026-12-05T08:24:34.376Z",
+      "actorUserId": "user-admin",
+      "actorName": "Amministrazione Bottega Liber",
+      "actorEmail": "admin@bottegaliber.it",
+      "entityType": "order_priority",
+      "entityId": "ord-e2e-1796459074187",
+      "summary": "Priorità ordine BL-2026-000106 cambiata da high a urgent",
+      "beforeSummary": "high",
+      "afterSummary": "urgent"
+    },
+    {
+      "id": "audit-1796459032621-1d74ad",
+      "timestamp": "2026-12-05T08:23:52.621Z",
+      "actorUserId": "user-admin",
+      "actorName": "Amministrazione Bottega Liber",
+      "actorEmail": "admin@bottegaliber.it",
+      "entityType": "order_priority",
+      "entityId": "ord-e2e-1796459032572",
+      "summary": "Priorità ordine BL-2026-000105 cambiata da high a urgent",
+      "beforeSummary": "high",
+      "afterSummary": "urgent"
+    }
+  ],
+  "emailSettings": {
+    "provider": "resend",
+    "fromEmail": "ordini@bottegaliber.it",
+    "fromName": "Bottega Liber Atelier",
+    "templates": {
+      "order_confirmation": {
+        "key": "order_confirmation",
+        "label": "Conferma Ordine con PDF Allegato",
+        "subject": "Conferma Ordine {{orderNumber}} · Bottega Liber",
+        "body": "Gentile {{customerName}},\n\nabbiamo ricevuto correttamente il tuo ordine {{orderNumber}} ({{eventName}}).\nIn allegato trovi il riepilogo ufficiale in PDF A4.\n\nPriorità selezionata: {{priorityLabel}}\nTotale ordine: € {{totalAmount}}\n\nTi aggiorneremo non appena l’ordine entrerà in lavorazione.\nUn cordiale saluto,\nBottega Liber",
+        "enabled": true
+      },
+      "draft_ready": {
+        "key": "draft_ready",
+        "label": "Bozza Impaginazione Pronta",
+        "subject": "Bozza impaginazione pronta per {{orderNumber}} · Bottega Liber",
+        "body": "Gentile {{customerName}},\n\nla bozza dell’impaginazione per il tuo album {{orderNumber}} ({{eventName}}) è pronta.\nAccedi alla tua area riservata Bottega Liber per visionarla e cliccare sul pulsante \"Approva Bozza\" così da autorizzare la stampa.\n\nUn cordiale saluto,\nBottega Liber",
+        "enabled": true
+      },
+      "order_shipped": {
+        "key": "order_shipped",
+        "label": "Ordine Spedito",
+        "subject": "Il tuo ordine {{orderNumber}} è stato spedito · Bottega Liber",
+        "body": "Gentile {{customerName}},\n\nil tuo album artigianale {{orderNumber}} ({{eventName}}) ha completato il controllo qualità ed è stato affidato al corriere per la spedizione.\n\nGrazie per aver scelto l’artigianalità Bottega Liber.",
+        "enabled": true
+      }
+    }
+  },
+  "emailLogs": [
+    {
+      "id": "mail-1796459092939-e57ea4",
+      "timestamp": "2026-12-05T08:24:52.939Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "draft_ready",
+      "subject": "Bozza impaginazione pronta per BL-2026-000107 · Bottega Liber",
+      "orderNumber": "BL-2026-000107",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459092879-4cf49e",
+      "timestamp": "2026-12-05T08:24:52.879Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "order_confirmation",
+      "subject": "Conferma Ordine BL-2026-000107 · Bottega Liber",
+      "orderNumber": "BL-2026-000107",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459074392-b96b4b",
+      "timestamp": "2026-12-05T08:24:34.392Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "draft_ready",
+      "subject": "Bozza impaginazione pronta per BL-2026-000106 · Bottega Liber",
+      "orderNumber": "BL-2026-000106",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459074195-94aeb6",
+      "timestamp": "2026-12-05T08:24:34.195Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "order_confirmation",
+      "subject": "Conferma Ordine BL-2026-000106 · Bottega Liber",
+      "orderNumber": "BL-2026-000106",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459032629-0623f4",
+      "timestamp": "2026-12-05T08:23:52.629Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "draft_ready",
+      "subject": "Bozza impaginazione pronta per BL-2026-000105 · Bottega Liber",
+      "orderNumber": "BL-2026-000105",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459032578-bd7a46",
+      "timestamp": "2026-12-05T08:23:52.578Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "order_confirmation",
+      "subject": "Conferma Ordine BL-2026-000105 · Bottega Liber",
+      "orderNumber": "BL-2026-000105",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459000148-b9845f",
+      "timestamp": "2026-12-05T08:23:20.148Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "draft_ready",
+      "subject": "Bozza impaginazione pronta per BL-2026-000104 · Bottega Liber",
+      "orderNumber": "BL-2026-000104",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    },
+    {
+      "id": "mail-1796459000105-c1eda9",
+      "timestamp": "2026-12-05T08:23:20.105Z",
+      "to": "giulia.moretti@gmail.com",
+      "templateKey": "order_confirmation",
+      "subject": "Conferma Ordine BL-2026-000104 · Bottega Liber",
+      "orderNumber": "BL-2026-000104",
+      "hasPdfAttachment": false,
+      "status": "logged_no_key",
+      "provider": "resend",
+      "detail": "Email salvata nel registro locale (EMAIL_API_KEY non configurata)."
+    }
+  ],
+  "backups": [
+    {
+      "id": "bkp-1796459093028-ea3c",
+      "fileName": "bottega-backup-manual_zip-2026-12-05T08-24-52-995Z.zip",
+      "createdAt": "2026-12-05T08:24:53.028Z",
+      "sizeBytes": 11609,
+      "kind": "manual_zip",
+      "ordersCount": 6,
+      "filesCount": 1
+    },
+    {
+      "id": "bkp-1796459074496-45b5",
+      "fileName": "bottega-backup-manual_zip-2026-12-05T08-24-34-455Z.zip",
+      "createdAt": "2026-12-05T08:24:34.496Z",
+      "sizeBytes": 11095,
+      "kind": "manual_zip",
+      "ordersCount": 5,
+      "filesCount": 1
+    },
+    {
+      "id": "bkp-1796458887372-d266",
+      "fileName": "bottega-backup-daily_auto-2026-12-05T08-21-26-309Z.zip",
+      "createdAt": "2026-12-05T08:21:27.372Z",
+      "sizeBytes": 7816,
+      "kind": "daily_auto",
+      "ordersCount": 2,
+      "filesCount": 0
+    }
+  ]
+}

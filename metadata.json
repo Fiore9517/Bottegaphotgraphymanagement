@@ -1,0 +1,6 @@
+{
+  "name": "Bottega Liber - Album Fotografici Artigianali",
+  "description": "Piattaforma di vendita e configuratore per album fotografici artigianali, gestione ordini, area fotografi affiliati con codice referral e backoffice Bottega Liber.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
